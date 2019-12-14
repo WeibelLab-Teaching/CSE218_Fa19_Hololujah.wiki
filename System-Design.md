@@ -1,3 +1,5 @@
+### System Architecture
+
 ![System Arch](https://i.imgur.com/1uXItD4.png)
 
 The System architecture for this project is based off the above diagram. We have used scripts here for downloading pictures and videos and the major components here. 
