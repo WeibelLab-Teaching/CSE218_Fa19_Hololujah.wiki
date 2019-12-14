@@ -1,12 +1,7 @@
-### Motivations
-
-The major motivations for this work is two-fold: -
- * [People](#Peoples)
- * [Technical](#Technical)
+### Environmental
+* reduces food waste
 
 ### People
-
-CookAR:- 
 
 * saves time 
 * keeps your kitchen counter clean
@@ -14,3 +9,7 @@ CookAR:-
 * gives more options while cooking
 * prevents indecision 
 
+### Technical
+
+* allows scaling of the lookup time
+* easily add more recipes
